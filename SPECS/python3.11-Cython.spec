@@ -10,7 +10,7 @@
 
 Name:           python%{python3_pkgversion}-Cython
 Version:        0.29.32
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Language for writing Python extension modules
 
 License:        ASL 2.0
@@ -97,6 +97,9 @@ mv %{buildroot}%{_bindir}/cythonize{,-%{python3_version}}
 %pycached %{python3_site}/cython.py
 
 %changelog
+* Mon Feb 13 2023 Charalampos Stratakis <cstratak@redhat.com> - 0.29.32-2
+- Bump release for gating
+
 * Thu Oct 20 2022 Charalampos Stratakis <cstratak@redhat.com> - 0.29.32-1
 - Initial package
 - Fedora contributions by:
